@@ -58,7 +58,7 @@ one mismatch. that's it. the text on both sides is identical (`'Data sources: Ca
 
 ![d527_run3_last](https://raw.githubusercontent.com/marksegg/cua-pptx-verifier-evidence/main/screenshots/d527_run3_last.png)
 
-spot the difference? there isn't one. both did the same work.
+Both did the same work I guess?
 
 ### mid-task — model working on chart data source:
 
