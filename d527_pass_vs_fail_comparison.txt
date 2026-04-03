@@ -1,0 +1,7 @@
+d527/run_2: score=0, total_mismatches=1
+  [DEBUG] desktopenv.metric.slides.debug:     MISMATCH: Slide 7, Shape 6, Para 1 - Different number of runs:
+  [DEBUG] desktopenv.metric.slides.debug: === COMPARISON FAILED - 1 checks failed ===
+
+d527/run_3: score=1, total_mismatches=0
+  [DEBUG] desktopenv.metric.slides.debug: === COMPARISON SUCCESSFUL - Files match ===
+

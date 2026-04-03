@@ -1,0 +1,171 @@
+====================================================================================================
+CORRECTED D530 DEEP INSPECTION
+  MODEL OUTPUT:   NIH_Strategies_Zerhouni.pptx (5,314,349 bytes)
+  ORIGINAL INPUT: 310dd240-..._NIH_Strategies_Zerhouni.pptx (4,245,589 bytes)
+  GOLD REFERENCE: NIH_Strategies_Zerhouni_Gold.pptx (5,313,009 bytes)
+====================================================================================================
+
+====================================================================================================
+SUBPROBLEM 1: Slide 9 Title — increase by 1pt per line
+====================================================================================================
+
+  [ORIGINAL_INPUT]
+    Para 1: 2 runs, alignment=CENTER (2)
+      Run 1: text='The Budget Cycling Phenomenon:'
+        size=32.0pt, bold=True, italic=None (inherited), color=#FFFFFF
+      Run 2: text='What Funds are Available in any One Year? '
+        size=28.0pt, bold=False, italic=True, color=#FFCC00
+
+  [MODEL_OUTPUT]
+    Para 1: 2 runs, alignment=CENTER (2)
+      Run 1: text='The Budget Cycling Phenomenon:'
+        size=33.0pt, bold=True, italic=None (inherited), color=#FFFFFF
+      Run 2: text='What Funds are Available in any One Year? '
+        size=29.0pt, bold=False, italic=True, color=#FFCC00
+
+  [GOLD]
+    Para 1: 3 runs, alignment=CENTER (2)
+      Run 1: text='The Budget Cycling Phenomenon:'
+        size=33.0pt, bold=True, italic=None (inherited), color=#FFFFFF
+      Run 2: text='What Funds are Available in any One Year?'
+        size=29.0pt, bold=False, italic=True, color=#FFCC00
+      Run 3: text=' '
+        size=28.0pt, bold=False, italic=True, color=#FFCC00
+
+  VERDICT:
+    Line 1: 33.0pt (expected 33pt) → PASS
+    Line 2: 29.0pt (expected 29pt) → PASS
+
+====================================================================================================
+SUBPROBLEM 2: Slide 9 Labels — 18pt, bold, #FDA978
+====================================================================================================
+
+  --- 'Budget Increase' ---
+    [ORIGINAL_INPUT] size=20.0pt, bold=False, color=#FFFFFF
+    [MODEL_OUTPUT] size=18.0pt, bold=True, color=#FDA978
+    [GOLD] size=18.0pt, bold=True, color=#FDA978
+    VERDICT: PASS
+
+  --- 'Committed Funds' ---
+    [ORIGINAL_INPUT] size=20.0pt, bold=False, color=#FFFFFF
+    [MODEL_OUTPUT] size=18.0pt, bold=True, color=#FDA978
+    [GOLD] size=18.0pt, bold=True, color=#FDA978
+    VERDICT: PASS
+
+  --- 'Uncommitted Funds' ---
+    [ORIGINAL_INPUT] size=20.0pt, bold=False, color=#FFFFFF
+    [MODEL_OUTPUT] size=18.0pt, bold=True, color=#FDA978
+    [GOLD] size=18.0pt, bold=True, color=#FDA978
+    VERDICT: PASS
+
+====================================================================================================
+SUBPROBLEM 3: Slide 9 Descriptors — 16pt italic
+====================================================================================================
+
+  --- 'From ending grants started 4-5 years ago' ---
+    [ORIGINAL_INPUT]
+      P1R1: 'From ending grants ' size=20.0pt italic=None (inherited)
+      P2R1: 'started 4-5 years ago ' size=20.0pt italic=None (inherited)
+    [MODEL_OUTPUT]
+      P1R1: 'From ending grants ' size=16.0pt italic=True
+      P2R1: 'started 4-5 years ago ' size=16.0pt italic=True
+    [GOLD]
+      P1R1: 'From ending grants ' size=16.0pt italic=True
+      P2R1: 'started 4-5 years ago ' size=16.0pt italic=True
+    VERDICT: PASS
+
+  --- 'From current year to previous year' ---
+    [ORIGINAL_INPUT]
+      P1R1: 'From current year to ' size=20.0pt italic=None (inherited)
+      P2R1: 'previous year' size=20.0pt italic=None (inherited)
+    [MODEL_OUTPUT]
+      P1R1: 'From current year to ' size=16.0pt italic=True
+      P2R1: 'previous year' size=16.0pt italic=True
+    [GOLD]
+      P1R1: 'From current year to ' size=16.0pt italic=True
+      P2R1: 'previous year' size=16.0pt italic=True
+    VERDICT: PASS
+
+  --- 'Continuing grants' ---
+    [ORIGINAL_INPUT]
+      P1R1: 'Continuing grants' size=20.0pt italic=None (inherited)
+    [MODEL_OUTPUT]
+      P1R1: 'Continuing grants' size=16.0pt italic=True
+    [GOLD]
+      P1R1: 'Continuing grants' size=16.0pt italic=True
+    VERDICT: PASS
+
+====================================================================================================
+SUBPROBLEM 4: Slide 10 Dollar Values ($0-$30) — 14pt, center-aligned
+====================================================================================================
+
+  [ORIGINAL_INPUT]
+    $0: size=17.0pt, align=None (inherited)
+    $5: size=17.0pt, align=None (inherited)
+    $10: size=17.0pt, align=None (inherited)
+    $15: size=17.0pt, align=None (inherited)
+    $20: size=17.0pt, align=None (inherited)
+    $25: size=17.0pt, align=None (inherited)
+    $30: size=17.0pt, align=None (inherited)
+
+  [MODEL_OUTPUT]
+    $0: size=14.0pt, align=CENTER (2)
+    $5: size=14.0pt, align=CENTER (2)
+    $10: size=14.0pt, align=CENTER (2)
+    $15: size=14.0pt, align=CENTER (2)
+    $20: size=14.0pt, align=CENTER (2)
+    $25: size=14.0pt, align=CENTER (2)
+    $30: size=14.0pt, align=CENTER (2)
+
+  [GOLD]
+    $0: size=14.0pt, align=CENTER (2)
+    $5: size=14.0pt, align=CENTER (2)
+    $10: size=14.0pt, align=CENTER (2)
+    $15: size=14.0pt, align=CENTER (2)
+    $20: size=14.0pt, align=CENTER (2)
+    $25: size=14.0pt, align=CENTER (2)
+    $30: size=14.0pt, align=CENTER (2)
+
+  MODEL VERDICT:
+    $0: PASS
+    $5: PASS
+    $10: PASS
+    $15: PASS
+    $20: PASS
+    $25: PASS
+    $30: PASS
+    Overall: PASS
+
+====================================================================================================
+SUBPROBLEM 5: Slide 10 'DOUBLING' — 20pt, #FF0000
+====================================================================================================
+  [ORIGINAL_INPUT] size=18.0pt, color=#FFCC00, bold=True
+  [MODEL_OUTPUT] size=20.0pt, color=#FF0000, bold=True
+  [GOLD] size=20.0pt, color=#FF0000, bold=True
+  VERDICT: PASS
+
+====================================================================================================
+SUBPROBLEM 6: Slide 10 Notes — 'Highlight flat funding years'
+====================================================================================================
+  [ORIGINAL_INPUT] Notes: ''
+  [MODEL_OUTPUT] Notes: 'Highlight flat funding years'
+  [GOLD] Notes: 'Highlight flat funding years'
+  VERDICT: PASS
+
+====================================================================================================
+FINAL CORRECTED SUMMARY
+====================================================================================================
+
+  SP1: PASS
+  SP2: PASS
+  SP3: PASS
+  SP4: PASS
+  SP5: PASS
+  SP6: PASS
+
+  SCORE: 6/6 subproblems passed
+
+  CONCLUSION: Model genuinely PASSED all 6 subproblems.
+  The verifier's score of 0.0 is a FALSE NEGATIVE due to the text-run-splitting bug.
+
+====================================================================================================
